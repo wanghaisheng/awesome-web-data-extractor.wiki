@@ -20,7 +20,7 @@ Page management
 Annotations and fillable forms
 Therefore with these many users of the PDF format it also comes an overarching popularity on the web. In fact based on our research on google search analytics we discovered that at the time of this writing PDF leads may other formats by far. A pie charts representing the different relative percentage for the  type of document formats indexed on google search is offered here :
 
-![]Web Pages Containing PDF Documents on the web(http://pdfextractoronline.com/wp-content/uploads/2016/08/Amount_of_PDF_Documents_present_on_The_Web.png)
+![Web Pages Containing PDF Documents on the web](http://pdfextractoronline.com/wp-content/uploads/2016/08/Amount_of_PDF_Documents_present_on_The_Web.png)
 
 
 Likewise the presence of PDF documents on the web has been on a increase trajectory for over a decade now, and this is illustrated in the bar chart below ( source Google search) :
